@@ -1,0 +1,6 @@
+env: "local"
+token_ttl: 1h
+jwt_key: "aaaДлинныйСекретныйКлючСДостаточнойДлиной1234567890"
+db_connection: "host=109.198.191.184 user=root password=6892524824 dbname=work_restorator port=5432 sslmode=disable timezone=Europe/Moscow"
+http_port: "8080"
+http_address: "192.168.0.3"
